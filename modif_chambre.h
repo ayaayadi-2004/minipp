@@ -1,0 +1,6 @@
+#ifndef MODIF_CHAMBRE_H_INCLUDED
+#define MODIF_CHAMBRE_H_INCLUDED
+
+void modif_chambre();
+
+#endif // MODIF_CHAMBRE_H_INCLUDED

@@ -1,0 +1,6 @@
+#ifndef CHOISIR_CHAMBRE_H_INCLUDED
+#define CHOISIR_CHAMBRE_H_INCLUDED
+
+
+void choisir_chambre();
+#endif // CHOISIR_CHAMBRE_H_INCLUDED

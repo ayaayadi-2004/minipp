@@ -1,0 +1,6 @@
+#ifndef MODIFIER_CLIENT_H_INCLUDED
+#define MODIFIER_CLIENT_H_INCLUDED
+
+void modifier_client();
+
+#endif // MODIFIER_CLIENT_H_INCLUDED

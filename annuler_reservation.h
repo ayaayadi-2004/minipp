@@ -1,0 +1,6 @@
+#ifndef ANNULER_RESERVATION_H_INCLUDED
+#define ANNULER_RESERVATION_H_INCLUDED
+
+void annuler_reservation();
+
+#endif // ANNULER_RESERVATION_H_INCLUDED

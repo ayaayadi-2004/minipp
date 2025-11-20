@@ -1,0 +1,7 @@
+#ifndef CHERCHER_CLIENT_H_INCLUDED
+#define CHERCHER_CLIENT_H_INCLUDED
+void chercher_client();
+
+
+
+#endif // CHERCHER_CLIENT_H_INCLUDED

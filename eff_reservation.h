@@ -1,0 +1,6 @@
+#ifndef EFF_RESERVATION_H_INCLUDED
+#define EFF_RESERVATION_H_INCLUDED
+
+void eff_reservation();
+
+#endif // EFF_RESERVATION_H_INCLUDED

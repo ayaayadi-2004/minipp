@@ -1,0 +1,189 @@
+# depslib dependency file v1.0
+1763587591 source:c:\users\ayadi\onedrive\bureau\miniprojetprog\main.c
+	<stdio.h>
+	<stdlib.h>
+	"gerer_chambre.h"
+	"eff_reservation.h"
+	"gerer_clients.h"
+	"cons_revervation.h"
+	"disponiblite.h"
+
+1763498177 c:\users\ayadi\onedrive\bureau\miniprojetprog\gerer_chambre.h
+
+1763498767 c:\users\ayadi\onedrive\bureau\miniprojetprog\eff_reservation.h
+
+1763499834 c:\users\ayadi\onedrive\bureau\miniprojetprog\gerer_clients.h
+
+1763499834 c:\users\ayadi\onedrive\bureau\miniprojetprog\cons_revervation.h
+
+1763499834 c:\users\ayadi\onedrive\bureau\miniprojetprog\disponiblite.h
+
+1763499910 source:c:\users\ayadi\onedrive\bureau\miniprojetprog\ajout_chambre.c
+	"ajout_chambre.h"
+	<stdio.h>
+	<stdlib.h>
+
+1763499834 c:\users\ayadi\onedrive\bureau\miniprojetprog\ajout_chambre.h
+
+1763500366 source:c:\users\ayadi\onedrive\bureau\miniprojetprog\modif_chambre.c
+	"modif_chambre.h"
+	<stdio.h>
+	<stdlib.h>
+
+1763500366 c:\users\ayadi\onedrive\bureau\miniprojetprog\modif_chambre.h
+
+1763500366 source:c:\users\ayadi\onedrive\bureau\miniprojetprog\supp_chambre.c
+	"supp_chambre.h"
+
+1763500366 c:\users\ayadi\onedrive\bureau\miniprojetprog\supp_chambre.h
+
+1763587591 source:c:\users\ayadi\onedrive\bureau\miniprojetprog\afficher_client.c
+	"afficher_client.h"
+
+1763587590 c:\users\ayadi\onedrive\bureau\miniprojetprog\afficher_client.h
+
+1763587590 source:c:\users\ayadi\onedrive\bureau\miniprojetprog\afficher_liste_chambre.c
+	"afficher_liste_chambre.h"
+
+1763587591 c:\users\ayadi\onedrive\bureau\miniprojetprog\afficher_liste_chambre.h
+
+1763587590 source:c:\users\ayadi\onedrive\bureau\miniprojetprog\afficher_reservation.c
+	"afficher_reservation.h"
+
+1763587591 c:\users\ayadi\onedrive\bureau\miniprojetprog\afficher_reservation.h
+
+1763587590 source:c:\users\ayadi\onedrive\bureau\miniprojetprog\afficher_reservation_c.c
+	"afficher_reservation_c.h"
+
+1763587591 c:\users\ayadi\onedrive\bureau\miniprojetprog\afficher_reservation_c.h
+
+1763587590 source:c:\users\ayadi\onedrive\bureau\miniprojetprog\afficher_reservation_pcl.c
+	"afficher_reservation_pcl.h"
+
+1763587590 c:\users\ayadi\onedrive\bureau\miniprojetprog\afficher_reservation_pcl.h
+
+1763587591 source:c:\users\ayadi\onedrive\bureau\miniprojetprog\afficher_statut_chambre.c
+	"afficher_statut_chambre.h"
+
+1763587590 c:\users\ayadi\onedrive\bureau\miniprojetprog\afficher_statut_chambre.h
+
+1763587590 source:c:\users\ayadi\onedrive\bureau\miniprojetprog\ajouter_client.c
+	"ajouter_client.h"
+
+1763587591 c:\users\ayadi\onedrive\bureau\miniprojetprog\ajouter_client.h
+
+1763587590 source:c:\users\ayadi\onedrive\bureau\miniprojetprog\annuler_reservation.c
+	"annuler_reservation.h"
+
+1763587590 c:\users\ayadi\onedrive\bureau\miniprojetprog\annuler_reservation.h
+
+1763587590 source:c:\users\ayadi\onedrive\bureau\miniprojetprog\chambres_disponibles.c
+	"chambres_disponibles.h"
+
+1763587590 c:\users\ayadi\onedrive\bureau\miniprojetprog\chambres_disponibles.h
+
+1763587590 source:c:\users\ayadi\onedrive\bureau\miniprojetprog\chercher_client.c
+	"chercher_client.h"
+
+1763587590 c:\users\ayadi\onedrive\bureau\miniprojetprog\chercher_client.h
+
+1763587591 source:c:\users\ayadi\onedrive\bureau\miniprojetprog\choisir_chambre.c
+	"choisir_chambre.h"
+
+1763587591 c:\users\ayadi\onedrive\bureau\miniprojetprog\choisir_chambre.h
+
+1763587591 source:c:\users\ayadi\onedrive\bureau\miniprojetprog\confirmer_reserv.c
+	"confirmer_reserv.h"
+
+1763587590 c:\users\ayadi\onedrive\bureau\miniprojetprog\confirmer_reserv.h
+
+1763587590 source:c:\users\ayadi\onedrive\bureau\miniprojetprog\disponiblite.c
+	"disponiblite.h"
+	"verifier_disponibilite.h"
+	"chambres_disponibles.h"
+	"sugg_chambres.h"
+	<stdio.h>
+	<stdlib.h>
+
+1763587590 c:\users\ayadi\onedrive\bureau\miniprojetprog\verifier_disponibilite.h
+
+1763587590 c:\users\ayadi\onedrive\bureau\miniprojetprog\sugg_chambres.h
+
+1763587591 source:c:\users\ayadi\onedrive\bureau\miniprojetprog\generer_num.c
+	"generer_num.h"
+
+1763587590 c:\users\ayadi\onedrive\bureau\miniprojetprog\generer_num.h
+
+1763587591 source:c:\users\ayadi\onedrive\bureau\miniprojetprog\gere_clients.c
+	"gerer_clients.h"
+	"ajouter_client.h"
+	"afficher_client.h"
+	"chercher_client.h"
+	"modifier_client.h"
+	"supprimer_client.h"
+	<stdio.h>
+	<stdlib.h>
+
+1763587590 c:\users\ayadi\onedrive\bureau\miniprojetprog\modifier_client.h
+
+1763587591 c:\users\ayadi\onedrive\bureau\miniprojetprog\supprimer_client.h
+
+1763587590 source:c:\users\ayadi\onedrive\bureau\miniprojetprog\gerer_chambre.c
+	<stdio.h>
+	<stdlib.h>
+	"gerer_chambre.h"
+	"ajout_chambre.h"
+	"supp_chambre.h"
+	"modif_chambre.h"
+	"afficher_liste_chambre.h"
+	"afficher_statut_chambre.h"
+
+1763587591 source:c:\users\ayadi\onedrive\bureau\miniprojetprog\modifier_client.c
+	"modifier_client.h"
+
+1763587591 source:c:\users\ayadi\onedrive\bureau\miniprojetprog\modifier_reservation.c
+	"modifier_reservation.h"
+
+1763587591 c:\users\ayadi\onedrive\bureau\miniprojetprog\modifier_reservation.h
+
+1763587590 source:c:\users\ayadi\onedrive\bureau\miniprojetprog\saisir_info_client.c
+	"saisir_info_client.h"
+
+1763587591 c:\users\ayadi\onedrive\bureau\miniprojetprog\saisir_info_client.h
+
+1763587591 source:c:\users\ayadi\onedrive\bureau\miniprojetprog\select_dates.c
+	"select_dates.h"
+
+1763587591 c:\users\ayadi\onedrive\bureau\miniprojetprog\select_dates.h
+
+1763587591 source:c:\users\ayadi\onedrive\bureau\miniprojetprog\sugg_chambres.c
+	"sugg_chambres.h"
+
+1763587590 source:c:\users\ayadi\onedrive\bureau\miniprojetprog\supprimer_client.c
+	"supprimer_client.h"
+
+1763587590 source:c:\users\ayadi\onedrive\bureau\miniprojetprog\verifier_disponibilite.c
+	"verifier_disponibilite.h"
+
+1763587639 source:c:\users\ayadi\onedrive\bureau\miniprojetprog\eff_reservation.c
+	"eff_reservation.h"
+	"saisir_info_client.h"
+	"select_dates.h"
+	"select_dates.h"
+	"confirmer_reserv.h"
+	"generer_num.h"
+	<stdio.h>
+	<stdlib.h>
+	"choisir_chambre.h"
+
+1763587665 source:c:\users\ayadi\onedrive\bureau\miniprojetprog\cons_revervation.c
+	"cons_revervation.h"
+	"afficher_reservation.h"
+	"afficher_reservation_c.h"
+	"afficher_reservation_pcl.h"
+	"afficher_reservation_pcl.h"
+	"modifier_reservation.h"
+	"annuler_reservation.h"
+	<stdio.h>
+	<stdlib.h>
+

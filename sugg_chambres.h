@@ -1,0 +1,6 @@
+#ifndef SUGG_CHAMBRES_H_INCLUDED
+#define SUGG_CHAMBRES_H_INCLUDED
+
+void sugg_chambres();
+
+#endif // SUGG_CHAMBRES_H_INCLUDED

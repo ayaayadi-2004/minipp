@@ -1,0 +1,6 @@
+#ifndef DISPONIBLITE_H_INCLUDED
+#define DISPONIBLITE_H_INCLUDED
+
+void disponibilite();
+
+#endif // DISPONIBLITE_H_INCLUDED

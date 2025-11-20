@@ -1,0 +1,6 @@
+#ifndef AFFICHER_RESERVATION_C_H_INCLUDED
+#define AFFICHER_RESERVATION_C_H_INCLUDED
+
+void afficher_reservation_c();
+
+#endif // AFFICHER_RESERVATION_C_H_INCLUDED

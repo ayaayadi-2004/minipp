@@ -1,0 +1,6 @@
+#ifndef AJOUTER_CLIENT_H_INCLUDED
+#define AJOUTER_CLIENT_H_INCLUDED
+
+void ajouter_client();
+
+#endif // AJOUTER_CLIENT_H_INCLUDED

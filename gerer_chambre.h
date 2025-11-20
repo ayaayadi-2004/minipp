@@ -1,0 +1,6 @@
+#ifndef GERER_CHAMBRE_H_INCLUDED
+#define GERER_CHAMBRE_H_INCLUDED
+void gerer_chambre();
+
+
+#endif // GERER_CHAMBRE_H_INCLUDED

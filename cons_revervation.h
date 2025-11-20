@@ -1,0 +1,6 @@
+#ifndef CONS_REVERVATION_H_INCLUDED
+#define CONS_REVERVATION_H_INCLUDED
+void cons_reservation();
+
+
+#endif // CONS_REVERVATION_H_INCLUDED

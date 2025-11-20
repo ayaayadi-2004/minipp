@@ -1,0 +1,6 @@
+#ifndef AJOUT_CHAMBRE_H_INCLUDED
+#define AJOUT_CHAMBRE_H_INCLUDED
+
+void ajout_chambre();
+
+#endif // AJOUT_CHAMBRE_H_INCLUDED

@@ -1,0 +1,6 @@
+#ifndef CONFIRMER_RESERV_H_INCLUDED
+#define CONFIRMER_RESERV_H_INCLUDED
+
+void confirmer_reserv();
+
+#endif // CONFIRMER_RESERV_H_INCLUDED

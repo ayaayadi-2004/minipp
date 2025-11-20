@@ -1,0 +1,6 @@
+#ifndef GERER_CLIENTS_H_INCLUDED
+#define GERER_CLIENTS_H_INCLUDED
+void gerer_clients();
+
+
+#endif // GERER_CLIENTS_H_INCLUDED

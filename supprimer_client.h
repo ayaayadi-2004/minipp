@@ -1,0 +1,6 @@
+#ifndef SUPPRIMER_CLIENT_H_INCLUDED
+#define SUPPRIMER_CLIENT_H_INCLUDED
+void supprimer_client();
+
+
+#endif // SUPPRIMER_CLIENT_H_INCLUDED

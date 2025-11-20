@@ -1,0 +1,6 @@
+#ifndef AFFICHER_CLIENT_H_INCLUDED
+#define AFFICHER_CLIENT_H_INCLUDED
+void afficher_client();
+
+
+#endif // AFFICHER_CLIENT_H_INCLUDED

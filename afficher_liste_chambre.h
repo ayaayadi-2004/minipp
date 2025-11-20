@@ -1,0 +1,6 @@
+#ifndef AFFICHER_LISTE_CHAMBRE_H_INCLUDED
+#define AFFICHER_LISTE_CHAMBRE_H_INCLUDED
+
+void afficher_liste_chambre();
+
+#endif // AFFICHER_LISTE_CHAMBRE_H_INCLUDED

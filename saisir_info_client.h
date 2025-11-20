@@ -1,0 +1,6 @@
+#ifndef SAISIR_INFO_CLIENT_H_INCLUDED
+#define SAISIR_INFO_CLIENT_H_INCLUDED
+void saisir_info_client();
+
+
+#endif // SAISIR_INFO_CLIENT_H_INCLUDED

@@ -1,0 +1,7 @@
+#ifndef CHAMBRES_DISPONIBLES_H_INCLUDED
+#define CHAMBRES_DISPONIBLES_H_INCLUDED
+
+void chambres_disponibles();
+
+
+#endif // CHAMBRES_DISPONIBLES_H_INCLUDED
